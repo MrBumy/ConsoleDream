@@ -1,0 +1,27 @@
+# Папка VS (это твоя ошибка)
+.vs/
+
+# Папки сборки
+bin/
+obj/
+
+# Папки пользователя
+.vscode/
+*.user
+*.suo
+
+# Системные файлы
+*.log
+*.tmp
+*.pid
+*.seed
+*.pid.lock
+
+# Папки зависимостей
+packages/
+*.nupkg
+
+# IDE
+*.sln.iml
+*.swp
+*.swo
