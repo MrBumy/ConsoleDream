@@ -1,11 +1,11 @@
 # 🌟 ConsoleDream
 
-[🇺🇸 English](#english) | [🇷🇺 Русский](#русский)
+[English](#english) | [Русский](#русский)
 
 ---
 
 <a id="english"></a>
-## 🇬🇧 English
+## English
 
 **ConsoleDream** is a beautiful, interactive console application built with C# that animates your text using smooth mathematical physics and color interpolation.
 
