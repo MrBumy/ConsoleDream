@@ -3,7 +3,7 @@
 🌍 **Select Language / Выберите язык:** [English](#-english) | [Русский](#-русский)
 
 ---
-
+<a id="-english"></a>
 ## English
 
 **ConsoleDream** is a beautiful, interactive console application built with C# that animates your text using smooth mathematical physics and color interpolation.
@@ -42,7 +42,7 @@
 * **ESC**: Go back to the previous menu or exit the animation.
 
 ---
-
+<a id="-russian"></a>
 ## Русский
 
 **ConsoleDream** — это красивое интерактивное консольное приложение на C#, которое анимирует ваш текст с использованием математических формул и плавных цветовых градиентов.
